@@ -6,3 +6,10 @@
    Apps interfaces needed to be adapted
 
 3. Polling stations IDs sometimes doesn't start from 1 and sometimes are not a consecutive range. Example: https://wybory2018.pkw.gov.pl/pl/obwody/146514
+
+
+When doing new deployments check:
+- data
+  - does polling stations have unique IDs? on which level uniuqe?
+- types
+  - does polling station unique IDs are numbers? That's how it is now done in DB
