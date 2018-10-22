@@ -47,3 +47,5 @@ Reports
 - status of forms filled and notes count by each observer / team
 - simple pie charts for each questions
 - everyone would like to have temporal reports: see what commissions have started counting at which hour, how long did it take, etc.
+- total amount spend observing
+- number of active observers / total observers
