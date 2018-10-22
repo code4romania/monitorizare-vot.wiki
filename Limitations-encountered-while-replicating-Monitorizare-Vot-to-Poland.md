@@ -19,6 +19,7 @@ When doing new deployments check:
 - types
   - does polling station unique IDs are numbers? That's how it is now done in DB
 - Coding questions is very important! Agree on that first
+- also seeing how the forms will look like in the app: Are some questions not mandatory? Is it better to frame sth as a seprate question, as a extra answer within the options or as an ask to add a note.
 
 Lessons learned from observes perspective
 ----
