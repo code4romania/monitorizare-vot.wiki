@@ -11,6 +11,9 @@ Needed adaptations
 
 3. Polling stations IDs sometimes doesn't start from 1 and sometimes are not a consecutive range. Example: https://wybory2018.pkw.gov.pl/pl/obwody/146514
 
+Time taken to adapt (over a month of work):
+- Krzys: 18 MD
+- Daniel: ?? 
 
 When doing new deployments check:
 ----
