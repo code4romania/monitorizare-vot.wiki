@@ -1,0 +1,1 @@
+Polling Place - (polling station), ro: 
