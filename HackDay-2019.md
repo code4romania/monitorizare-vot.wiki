@@ -41,3 +41,115 @@ Iar pentru conturi de test pentru aplicație, scrie-ne un mesaj pe
 
 ### Cum lucrăm?
 Fork - checkout dev - work - push - pull request. Pentru mai multe detalii, consultați contributing.md. 
+
+
+
+
+
+# Platforma publica
+
+n-are swagger pt api
+
+# Admin ONG
+
+https://monitorizarevotong.azurewebsites.net/login
+
+https://monitorizarevotong.azurewebsites.net/swagger/ui/index.html
+
+# Android
+
+https://mv-mobile-prod.azurewebsites.net/swagger/ui/index.html
+
+# conturi test
+
+numere de test - parola e 201812
+
+0700000001
+
+0700000002
+
+0700000003
+
+0700000004
+
+0700000005
+
+0700000006
+
+0700000007
+
+0700000008
+
+0700000009
+
+0700000010 - Irina
+
+0700000011 - Iulia Stana - hackday online
+
+0700000012
+
+0700000013
+
+0700000014
+
+0700000015
+
+0700000016
+
+0700000017
+
+0700000018
+
+0700000019
+
+0700000020
+
+0700000021
+
+0700000022
+
+0700000023
+
+0700000024
+
+0700000025
+
+0700000026
+
+0700000027
+
+0700000028
+
+0700000029
+
+0700000030
+
+0700000031
+
+0700000032
+
+0700000033
+
+0700000034
+
+0700000035
+
+0700000036
+
+0700000037
+
+0700000038
+
+0700000039
+
+0700000040
+
+0700000041
+
+0700000042
+
+0700000043
+
+0700000044
+
+0700000045
