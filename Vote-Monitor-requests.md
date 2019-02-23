@@ -19,4 +19,4 @@
 - real time flag answers
 - dashboard update in real time
 - data dump on demand _(pivot in excel)_
-- [swd] să facem o bucată undeva pe aplicatie sau pe fiecarevot sau pe vot corect etc. - bagi informatii generale - ca training pt observatori. - valabil pt orice alegeri
+- ~[swd] să facem o bucată undeva pe aplicatie sau pe fiecarevot sau pe vot corect etc. - bagi informatii generale ca training pt observatori. - valabil pt orice alegeri~ **no dev effort**
