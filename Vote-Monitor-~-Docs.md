@@ -16,15 +16,15 @@ Since its initial development, Vote Monitor has been deployed three times in two
 
 ## Redeployment Guide
 
-Setup steps
+[Setup steps](https://github.com/code4romania/monitorizare-vot/wiki/Setup-steps)
 
 ## App Architecture
 
-High level architecture
+[High level architecture](https://github.com/code4romania/monitorizare-vot/wiki/High-level-architecture)
 
-Data model
+[Data model](https://github.com/code4romania/monitorizare-vot/wiki/Data-model)
 
-Sequence diagrams
+[Sequence diagrams](https://github.com/code4romania/monitorizare-vot/wiki/Sequence-diagrams)
 
 ## App design
 
