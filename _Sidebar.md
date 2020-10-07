@@ -11,3 +11,10 @@
 * [High level architecture](https://github.com/code4romania/monitorizare-vot/wiki/High-level-architecture)
 * [Data model](https://github.com/code4romania/monitorizare-vot/wiki/Data-model)
 * [Sequence diagrams](https://github.com/code4romania/monitorizare-vot/wiki/Sequence-diagrams)
+
+# Redeploys & Lessons Learned
+* [Lessons learned from replicating Monitorizare Vot to Poland
+](https://github.com/code4romania/monitorizare-vot/wiki/Lessons-learned-from-replicating-Monitorizare-Vot-to-Poland)
+* [Tests](https://github.com/code4romania/monitorizare-vot/wiki/Tests)
+* [Vote Monitor requests
+](https://github.com/code4romania/monitorizare-vot/wiki/Vote-Monitor-requests)
