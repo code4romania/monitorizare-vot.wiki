@@ -8,20 +8,20 @@
 
 ### Edit appsettings.json
 
-DB credentials
+**DB credentials**
 ```
 "ConnectionStrings": {
      "DefaultConnection": "ADD_DB_CONNECTION_STRING_HERE"
   },
 ```
-Hashing for passwords
+**Hashing for passwords**
 ```
 "HashOptions": {
   "Salt": "ADD_SALT",
   "ServiceType": ADD "Hash" or "ClearText"
 },
 ```
-Mobile security
+**Mobile security**
 - add string for incorrect login error displayed on mobile devices
 - set `LockDevice` = should users only be allowed to login from a single device?
 ```
@@ -30,13 +30,13 @@ Mobile security
     "LockDevice": ADD true/false
   },
 ```
-Setup for push notifications
+**Setup for push notifications**
 ```
   "FirebaseServiceOptions": {
     "ServerKey": "ADD_URL_TO_FIREBASE_CONFIG_JSON"
   },
 ```
-Setup for file storage (needed for loading pictures and video to notes)
+**Setup for file storage (needed for loading pictures and video to notes)**
 ```
 "FileServiceOptions": {
     "Type": "BlobService"
@@ -48,13 +48,24 @@ Setup for file storage (needed for loading pictures and video to notes)
     "UseHttps": true
 }
 ```
-Set Redis Cache
+**Set Application Cache**
+```
+"ApplicationCacheOptions": {
+	"Implementation": "{`NoCache`, `MemoryDistributedCache` or `RedisCache`}",
+	"Hours": 0,
+	"Minutes": 30,
+	"Seconds": 0
+}
+```
+_For RedisCache `RedisCacheOptions` should be present and properly configured_
+**Set Redis Cache**
 ```
   "RedisCacheOptions": {
     "Configuration": "",
     "InstanceName": ""
   },
 ```
+
 ### Load DB data
 - add master admin ngo - with the organiser flag set to true -> see info here for generating passwords https://github.com/code4romania/monitorizare-vot/blob/develop/docs/GettingStarted.md
 - add regular ngo accounts
