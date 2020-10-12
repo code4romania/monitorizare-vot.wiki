@@ -1,5 +1,3 @@
-High level architecture
-
 The app has three main parts:
 - a REST API for both the mobile apps and the web admin
 - a Web Admin app
