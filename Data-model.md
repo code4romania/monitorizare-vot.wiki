@@ -21,3 +21,5 @@ An observer can add:
 * Notes
 
 ![Data model](https://github.com/code4romania/monitorizare-vot/blob/develop/docs/images/data_model.png)
+
+Some dummy db data can be found [here](https://github.com/code4romania/monitorizare-vot/tree/develop/docs/dummy-db-data) for testing the app.
